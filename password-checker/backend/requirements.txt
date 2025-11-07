@@ -1,0 +1,9 @@
+# Cryptographically Secure Password Generator
+# Python dependencies for password-checker backend
+
+# Testing framework
+pytest>=7.4.0
+
+# Note: All other dependencies (secrets, string, typing, argparse, math)
+# are part of Python's standard library and don't need to be installed
+

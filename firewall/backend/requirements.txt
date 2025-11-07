@@ -1,0 +1,7 @@
+# Firewall Project
+# This project uses Node.js/JavaScript, not Python
+# No Python dependencies required
+# 
+# For Node.js dependencies, see package.json
+# Install with: npm install
+

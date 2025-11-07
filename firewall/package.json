@@ -1,0 +1,21 @@
+{
+  "name": "firewall-control-center",
+  "version": "1.0.0",
+  "description": "Advanced Firewall Management System with Real-time Monitoring",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "echo 'Please run backend and frontend in separate terminals' && echo 'Terminal 1: npm run backend' && echo 'Terminal 2: npm run frontend'"
+  },
+  "keywords": [
+    "firewall",
+    "security",
+    "network",
+    "cybersecurity",
+    "monitoring"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
+
